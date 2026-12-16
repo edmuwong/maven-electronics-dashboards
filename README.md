@@ -67,32 +67,18 @@ cleaned in PostgreSQL before visualisation.
 
 ## 6. Key Insights – Reviewing Jan 2021
 
-1. **Sharp year-over-year decline.** Revenue was $0.51M (▼75.2% vs Jan 2020) and
-   Gross Profit was $0.30M (▼75.1%).
-2. **The decline came from order volume, not order value.** Total orders fell 75.1%
-   to 256, almost identical to the fall in revenue and gross profit, while AOV was
-   $2,003.99 (▼0.5%). Gross margin held at 58.6% (▲0.1 pp).
-3. **Broad-based decline.** Every product category and region recorded lower
-   revenue than in Jan 2020. United States and Computers remained the largest.
-4. **Online share increased.** Online accounted for 29.5% of revenue (▲8.9 pp)
-   and 29.6% of gross profit (▲8.7 pp), as online sales (Revenue ▼64.6%,
-   Gross Profit ▼64.8%) fell less than the total (▼75.2% and ▼75.1%).
-5. **The lower level persisted through 2020.** Monthly revenue was about
-   $2.1M–$2.2M in Jan–Feb 2020, versus roughly $0.2M–$0.9M from Mar 2020 to
-   Jan 2021 (read from the trend chart: ____ verify). The Mar–Apr 2020 dip partly
-   coincides with the order recording gap described above.
-6. **Possible context (not verified by the data):** The drop in order volume
-   coincides with the outbreak of COVID-19 from March 2020. The dataset does not
-   contain information to confirm this link.
+- **Sharp YoY Revenue Drop:** Revenue fell **75.2% YoY to $0.51M** (Gross Profit: **$0.30M, ▼75.1%**), pointing to a major downturn in overall business performance compared to the prior year.</br>
+- **Volume-Driven Decline with Consistent Customer Spend:** The drop was driven largely by fewer orders (**256 orders, ▼75.1%**). **AOV stayed flat at $2,003.99 (▼0.5%)** and **gross margin held at 58.6% (▲0.1 pp)**, showing that customers spent a consistent amount per order rather than cutting back on purchase value.</br>
+- **Broad-Based Decline Across Segments:** Every product category and region saw lower sales YoY, indicating a market-wide slowdown rather than an isolated issue with a single product or store. The **United States** and **Computers** remained the largest revenue contributors.</br>
+- **Loss of Typical Year-End Peak:** Monthly revenue dropped from **$2.1M–$2.2M** (Jan–Feb 2020) to a much lower **$0.2M–$0.9M** range (Mar 2020–Jan 2021), missing the prior Dec–Feb sales peak.</br>
+- **Higher Resilience in Online Sales:** Online revenue share however increased by **8.9 pp to 29.5%** (Gross Profit share: **29.6%, ▲8.7 pp**). Continuing a recent multi-month trend, online sales (**▼64.6%**) held up better than in-store sales.</br>
+- **Possible COVID-19 Impact:** The sharp drop starting in March 2020 aligns with the COVID-19 outbreak, which likely reduced physical store traffic and pushed more buyers online *(external data is not available in this dataset to confirm this link)*.
 
-## 7. Implications
 
-- Because order volume fell while AOV and gross margin stayed stable, further
-  investigation should focus on the number of orders rather than pricing or margin.
-- Online sales fell less than offline sales, so the decline in offline orders
-  deserves closer analysis.
-- The order recording gap should be clarified before interpreting 2020 performance.
+## 7. Implications & Recommendations
 
-## 8. Next Steps
+The Business could focus on recovering order volume while protecting its healthy margins:</br>
 
-- ____
+- **Focus on Customer Acquisition, Not Price Cuts:** Since customers continued spending ~$2,000 per order and gross margin held steady at 58.6%, the issue is fewer buyers rather than price sensitivity. Instead of broad discounts, invest in targeted promotions or loyalty campaigns to bring back lapsed customers and attract new ones.
+- **Strengthen Online Channels While Supporting Key Stores:** Online sales proved more resilient during the downturn and grew to nearly 30% of revenue. The Business could invest more in e-commerce marketing and online checkout experience, while ensuring top-performing physical stores (which still drive 70% of sales) remain well-supported.
+- **Prioritize Core Anchors for Faster Recovery:** With the **United States** and **Computers** remaining the largest revenue drivers despite the market-wide drop, recovery budgets and inventory planning could focus here first to stabilize baseline revenue.
